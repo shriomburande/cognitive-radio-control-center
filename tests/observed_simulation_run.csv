@@ -1,0 +1,5 @@
+source,run_date,scenario,settling_s,measurement_s,sent,delivered,lost,pdr_percent,plr_percent,mean_modeled_rssi_dbm,mean_synthetic_quality_percent,observed_virtual_channels,recovery_ms,counter_gaps,scenario_mismatches,outcome
+simulation,2026-12-19,Normal / near,5,10,20,12,8,60,40,-34.5,77.3,1,,0,0,REVIEW
+simulation,2026-12-19,Simulated degradation,5,10,20,15,5,75,25,-55.7,76.7,1,,0,0,MEASURED
+simulation,2026-12-19,Receiver power OFF,5,10,20,0,20,0,100,,69.8,1,,0,0,PASS
+simulation,2026-12-19,Receiver recovery,5,10,20,19,1,95,5,-35.1,90.2,1 / 6,1623,0,0,PASS
