@@ -125,14 +125,41 @@ For terminal-only compilation, deployment, and clean-machine testing, see
 
 ### Desktop preview
 
-To add screenshots of the actual running application to this repository,
-follow [the screenshot guidelines](docs/assets/README.md). Use clean app-only
-captures and label them simulation or hardware mode. Do not publish fabricated
-hardware telemetry.
+### Simulation Dashboard
 
-<!-- After adding an approved screenshot, uncomment and adapt:
-![Simulation dashboard](docs/assets/dashboard.png)
--->
+![Dashboard](docs/assets/dashboard.png)
+
+### Live Graphs
+
+![Live Graphs](docs/assets/graphs.png)
+
+### Wireless Messenger
+
+![Messenger](docs/assets/messenger.png)
+
+### Adaptive Channel Monitoring
+
+![Channel Monitor](docs/assets/channels.png)
+
+### Virtual Embedded Devices
+
+![Embedded Devices](docs/assets/embedded-devices.png)
+
+### Intelligent Link Analysis
+
+![Analysis](docs/assets/analysis.png)
+
+### SQLite Reports
+
+![Reports](docs/assets/reports.png)
+
+### ESP32 Hardware Interface
+
+![Hardware](docs/assets/hardware.png)
+
+### Automated Validation
+
+![Validation](docs/assets/validation.png)
 
 ## Validation results
 
